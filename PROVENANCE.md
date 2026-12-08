@@ -59,6 +59,7 @@ browsers, user profiles, or Microsoft services.
 | `security-review` | Local review workflow, published under [MIT](skills/security-review/LICENSE) at the user's direction. No original third-party source was established during the initial export. | The installed `SKILL.md` is the source of this snapshot. |
 | `commit-push` | Local Git workflow, published under [MIT](skills/commit-push/LICENSE) at the user's direction. No original third-party source was established during the initial export. | [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) describes the referenced commit convention, not the origin of this skill. |
 | `whatsapp-reader` | Locally maintained instructions and UI metadata, published under [MIT](skills/whatsapp-reader/LICENSE) at the user's direction. This is not a WAHA-distributed skill. | [WAHA native MCP](https://waha.devlike.pro/docs/apps/mcp/), [chat operations](https://waha.devlike.pro/docs/how-to/chats/), and [GOWS engine](https://waha.devlike.pro/docs/engines/gows/). These are dependency documentation, not a claim of copied implementation. |
+| `compress` | Locally maintained Codex instructions and explicit invocation metadata for concise technical replies. | [Caveman v5.1.0](https://github.com/JuliusBrussee/caveman/blob/v5.1.0/skills/caveman/SKILL.md) informs the clarity rules. [RTK](https://github.com/rtk-ai/rtk) is an optional terminal filter. |
 
 On November 10, 2026, the user authorized MIT licensing of these three skill
 packages with `Copyright (c) 2026 Wallace Patrick`. Each package contains the

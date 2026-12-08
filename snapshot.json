@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-11-10",
+  "snapshotDate": "2026-12-08",
   "description": "Installed skill snapshots; reference upstream revisions are documented in PROVENANCE.md, not asserted as installed revisions.",
   "skills": [
     {
@@ -30,6 +30,10 @@
     {
       "name": "playwright-cli",
       "installation": "~/.agents/skills/playwright-cli"
+    },
+    {
+      "name": "compress",
+      "installation": "~/.codex/skills/compress"
     }
   ],
   "files": [
@@ -226,6 +230,16 @@
     {
       "path": "skills/playwright-cli/references/video-recording.md",
       "sha256": "0cea7708999aa663701917615889a84cbc05200718bb161de9a5366a826c2b4d",
+      "executable": false
+    },
+    {
+      "path": "skills/compress/SKILL.md",
+      "sha256": "5f79a4a498ac4e6da522b78db463c3fab0e4d729bbeeae1eb33ac315f121f852",
+      "executable": false
+    },
+    {
+      "path": "skills/compress/agents/openai.yaml",
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
       "executable": false
     }
   ]

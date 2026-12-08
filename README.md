@@ -1,6 +1,6 @@
 # Codex skills
 
-Seven skills from Wallace's local development workflow, published with their
+Eight skills from Wallace's local development workflow, published with their
 supporting references, scripts, and available source attribution.
 
 These are snapshots of the installed versions, including local customizations.
@@ -18,11 +18,12 @@ and publishing this repository does not change the active local installation.
 | [playwright-cli](skills/playwright-cli/SKILL.md) | Browser automation through Playwright CLI | `~/.agents/skills/playwright-cli` |
 | [commit-push](skills/commit-push/SKILL.md) | Atomic commits and explicitly authorized publication | `~/.codex/skills/commit-push` |
 | [whatsapp-reader](skills/whatsapp-reader/SKILL.md) | Bounded WhatsApp reading, media downloads, and transcription | `~/.codex/skills/whatsapp-reader` |
+| [compress](skills/compress/SKILL.md) | Opt-in concise technical responses with optional terminal filtering | `~/.codex/skills/compress` |
 
 Each directory preserves its installed `references/`, `scripts/`, and `agents/`
 files when present. See [provenance and credits](PROVENANCE.md) for upstream
 links, customization notes, and licensing boundaries. The
-[snapshot manifest](snapshot.json) records SHA-256 hashes for the 39 imported
+[snapshot manifest](snapshot.json) records SHA-256 hashes for the 41 imported
 files; it excludes repository documentation and the separately retrieved
 upstream license notices, as well as the local license files added after the
 initial snapshot.
@@ -52,6 +53,7 @@ accounts, grant permissions, or automatically update your skills.
 
 ## External dependencies and limitations
 
+- `compress` uses explicit invocation with `$compress`. [RTK](https://github.com/rtk-ai/rtk) is optional for filtered terminal output.
 - `playwright-cli` requires the separate
   [Microsoft Playwright CLI](https://github.com/microsoft/playwright-cli) and a
   supported browser. Browser profiles, cookies, traces, and screenshots are not
@@ -71,7 +73,7 @@ accounts, grant permissions, or automatically update your skills.
 
 ## Publication scope
 
-Only the seven listed skills are included. The WhatsApp sender, memory-derived
+Only the eight listed skills are included. The WhatsApp sender, memory-derived
 procedures, other installed skills, Codex configuration, histories, messages,
 media, secrets, installer metadata, and generated caches are excluded.
 
@@ -91,7 +93,7 @@ Each license is included inside its skill directory so it travels with a copied
 installation. The WhatsApp license covers this skill's instructions and UI
 metadata, not WAHA, MCP implementations, ASR models, or other dependencies.
 
-There is no single blanket license for this mixed-origin collection. The other
+There is no single blanket license for this mixed-origin collection. Imported
 skills retain their upstream licenses and credits. Follow the per-source terms
 in [PROVENANCE.md](PROVENANCE.md); the MIT grants above do not relicense
 third-party material.
